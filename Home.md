@@ -1,2 +1,2 @@
 # Use Case Diagram
-![](/Images/Use Case Diagram.jpg)
+![](https://github.com/HORACEYOUNG/8Pax_CZ3003GroupProject/Images/Use Case Diagram.jpg)
