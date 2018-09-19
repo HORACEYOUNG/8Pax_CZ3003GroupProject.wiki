@@ -8,7 +8,7 @@ Usage scenarios:
 
 Design Rationales:
 
-**Public method 1**
+**Public method 2**
 
 Functionality:
 
