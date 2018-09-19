@@ -1,4 +1,4 @@
-#API
+# API
 **Public method 1**
 
 Functionality:
